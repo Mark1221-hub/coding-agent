@@ -1,0 +1,6 @@
+onlyBuiltDependencies:
+  - esbuild
+  - "@tailwindcss/oxide"
+dangerouslyAllowAllBuilds: true
+overrides:
+  highlight.js: 10.7.3

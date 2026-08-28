@@ -1,0 +1,19 @@
+[project]
+name = "coding-agent"
+version = "0.1.0"
+description = "A minimal coding agent driven by an LLM: reads/writes files and executes commands locally."
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27",
+    "tiktoken>=0.7",
+]
+
+[project.scripts]
+coding-agent = "agent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["agent*"]

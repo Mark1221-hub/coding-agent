@@ -1,0 +1,4 @@
+[
+  {"name": "demo-a", "subdir": "demo/a", "task": "在目录里创建一个 hello.txt，内容为 Hello from A"},
+  {"name": "demo-b", "subdir": "demo/b", "task": "在目录里创建一个 hello.txt，内容为 Hello from B"}
+]
